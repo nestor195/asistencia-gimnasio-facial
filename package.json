@@ -1,0 +1,11 @@
+{
+  "name": "aforo-gimnasio-facial",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Control de asistencia para gimnasio por reconocimiento facial, 100% en el navegador",
+  "scripts": {
+    "test": "node --test",
+    "serve": "python3 -m http.server 8080"
+  }
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aforo — Control de asistencia para gimnasio por reconocimiento facial</title>
+    <meta
+      name="description"
+      content="Demo de control de asistencia para gimnasio con reconocimiento facial. Corre entero en el navegador: socios, cuotas e historial en IndexedDB, sin servidor."
+    />
+    <meta name="theme-color" content="#0f766e" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M9 12V10a1 1 0 0 1 1-1h2M20 9h2a1 1 0 0 1 1 1v2M23 20v2a1 1 0 0 1-1 1h-2M12 23H10a1 1 0 0 1-1-1v-2'/%3E%3Cpath d='M12.5 14v.01M19.5 14v.01M13 18.5a4 4 0 0 0 6 0'/%3E%3C/g%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="lateral">
+        <div class="marca">
+          <div class="marca-logo">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2" />
+              <path d="M9 10.5v.01M15 10.5v.01M9.5 15a3.5 3.5 0 0 0 5 0" />
+            </svg>
+          </div>
+          <div>
+            <div class="marca-titulo">Aforo</div>
+            <div class="marca-bajada">Gimnasio</div>
+          </div>
+        </div>
+        <nav class="nav" id="nav"></nav>
+      </aside>
+
+      <div class="contenido">
+        <div class="aviso-demo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 11v5.5M12 7.8v.01" />
+          </svg>
+          <span><strong>Demo de portfolio.</strong> No es un control de acceso de producción: una foto puede engañar al reconocimiento. Los datos que cargues quedan en este navegador.</span>
+        </div>
+        <header class="barra">
+          <div>
+            <h1 id="tituloVista">Panel</h1>
+            <p id="bajadaVista"></p>
+          </div>
+          <div class="barra-acciones" id="accionesVista"></div>
+        </header>
+        <main id="vista"></main>
+
+        <footer class="pie-sitio">
+          <span>Demo hecha por Nestor Taborda</span>
+          <nav class="pie-enlaces" aria-label="Perfiles">
+            <a href="https://github.com/nestor195" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/nestor-taborda/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/nestor.net.dev/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </nav>
+        </footer>
+      </div>
+    </div>
+
+    <div id="modales"></div>
+    <div id="toasts" class="toasts" aria-live="polite"></div>
+
+    <div class="cargando" id="cargando">
+      <div class="cargando-caja">
+        <div class="spinner"></div>
+        <div>Preparando Aforo…</div>
+      </div>
+    </div>
+
+    <script src="vendor/face-api.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
